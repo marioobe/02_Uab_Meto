@@ -100,16 +100,25 @@ def wilcoxon_block(pre: pd.Series, post: pd.Series) -> list[str]:
     sd_w = math.sqrt(n * (n + 1) * (2 * n + 1) / 24)
     z_value = (w - mean_w) / sd_w if sd_w else 0.0
     effect = abs(z_value) / math.sqrt(n)
+    changed = int((diff != 0).sum())
+    zeros = n - changed
 
     lines += [
         f"- Jumlah pasangan: **{n}**",
+        f"- Pasangan berubah: **{changed}**; tidak berubah: **{zeros}**",
         f"- Statistik W: **{num(w, 1)}**",
         f"- Nilai p (dua sisi, metode {method}): **{num(p_value, 4)}**",
-        f"- Effect size r = |Z|/√n: **{num(effect, 3)}** "
-        f"(Z ≈ {num(z_value, 3)})",
-        f"- Kesimpulan: {'terdapat perbedaan signifikan' if p_value < 0.05 else 'tidak terdapat perbedaan signifikan'} "
-        "pada taraf 0,05.",
     ]
+    if changed >= 5:
+        lines.append(f"- Effect size r = |Z|/√n: **{num(effect, 3)}** "
+                     f"(Z ≈ {num(z_value, 3)})")
+    else:
+        lines.append("- Effect size tidak diinterpretasikan karena pasangan yang "
+                     "berubah kurang dari 5.")
+    lines.append(
+        f"- Kesimpulan: {'terdapat perbedaan signifikan' if p_value < 0.05 else 'tidak terdapat perbedaan signifikan'} "
+        "pada taraf 0,05."
+    )
     return lines
 
 
@@ -219,41 +228,54 @@ def main() -> int:
         data[f"post_a{i}"] = data[f"post_a{i}"].map(letter)
 
     for i in range(1, 4):
+        # Bagian B: jawaban kosong dihitung 0 (tidak menjawab = tidak tahu).
         data[f"pre_b{i}_ok"] = data[f"pre_b{i}"].map(
-            lambda v: None if letter(v) is None else int(letter(v) == KEY_B[str(i)]))
+            lambda v: int(letter(v) == KEY_B[str(i)]))
         data[f"post_b{i}_ok"] = data[f"post_b{i}"].map(
-            lambda v: None if letter(v) is None else int(letter(v) == KEY_B[str(i)]))
+            lambda v: int(letter(v) == KEY_B[str(i)]))
 
     data["pre_total"] = data[[f"pre_b{i}_ok" for i in range(1, 4)]].sum(
         axis=1, min_count=3)
     data["post_total"] = data[[f"post_b{i}_ok" for i in range(1, 4)]].sum(
         axis=1, min_count=3)
-    data = data.dropna(subset=["pre_total", "post_total"]).reset_index(drop=True)
 
-    data["gain"] = data["post_total"] - data["pre_total"]
-    data["n_gain"] = [n_gain(p, q) for p, q in zip(data["pre_total"], data["post_total"])]
-    data["kategori"] = [n_gain_category(v) for v in data["n_gain"]]
+    pre_filled = data[[f"pre_b{i}" for i in range(1, 4)]].apply(
+        lambda col: col.astype(str).str.strip().ne("")).any(axis=1)
+    post_filled = data[[f"post_b{i}" for i in range(1, 4)]].apply(
+        lambda col: col.astype(str).str.strip().ne("")).any(axis=1)
+
+    learning = data[pre_filled & post_filled].copy().reset_index(drop=True)
+    post_data = data[post_filled].copy().reset_index(drop=True)
+    if learning.empty:
+        print("Tidak ada pasangan pre-post yang lengkap.")
+        return 0
+
+    learning["gain"] = learning["post_total"] - learning["pre_total"]
+    learning["n_gain"] = [n_gain(p, q) for p, q in
+                          zip(learning["pre_total"], learning["post_total"])]
+    learning["kategori"] = [n_gain_category(v) for v in learning["n_gain"]]
 
     out: list[str] = ["# Hasil Analisis Data Uji Coba", ""]
     out += [f"Sumber data: `{Path(args.rekap).name}`", ""]
 
     out += ["## 1. Responden", "",
-            f"- Jumlah responden dianalisis: **{len(data)}**",
-            f"- Kelas: {', '.join(sorted(set(k for k in data['kelas'] if k))) or '—'}",
-            f"- Populasi kelas: **29 siswa** (isi manual bila berbeda)",
-            f"- Tingkat pengembalian: **{pct(len(data), 29)}%**", ""]
+            f"- Pasangan pre–post dianalisis: **{len(learning)}**",
+            f"- Lembar post-test untuk penerimaan pengguna: **{len(post_data)}**",
+            f"- Kelas: {', '.join(sorted(set(k for k in learning['kelas'] if k))) or '—'}",
+            f"- Populasi kelas: **29 siswa**",
+            f"- Tingkat pengembalian pasangan: **{pct(len(learning), 29)}%**", ""]
 
     out += ["## 2. Hasil belajar kosakata", "",
             "### 2.1 Skor per siswa", "",
             "| Kode | Pre (0-3) | Post (0-3) | Gain | N-gain | Kategori |",
             "|---|---:|---:|---:|---:|---|"]
-    for _, row in data.iterrows():
+    for _, row in learning.iterrows():
         ng = "—" if pd.isna(row["n_gain"]) else num(row["n_gain"], 2)
         out.append(f"| {row['kode']} | {int(row['pre_total'])} | {int(row['post_total'])} | "
                    f"{int(row['gain'])} | {ng} | {row['kategori']} |")
 
-    pre_desc = describe(data["pre_total"])
-    post_desc = describe(data["post_total"])
+    pre_desc = describe(learning["pre_total"])
+    post_desc = describe(learning["post_total"])
 
     def desc_row(label: str, d: dict) -> str:
         if d["n"] == 0:
@@ -268,23 +290,28 @@ def main() -> int:
             desc_row("Post-test", post_desc),
             ""]
 
-    valid_gain = data["n_gain"].dropna()
+    valid_gain = learning["n_gain"].dropna()
+    ceiling = int((learning["pre_total"] == 3).sum())
     if not valid_gain.empty:
-        out.append(f"- Rata-rata N-gain: **{num(valid_gain.mean(), 3)}** "
+        out.append(f"- Rata-rata N-gain (hanya {len(valid_gain)} siswa yang memiliki "
+                   f"ruang peningkatan): **{num(valid_gain.mean(), 3)}** "
                    f"({n_gain_category(valid_gain.mean())})")
-    counts = data["kategori"].value_counts()
+    if ceiling:
+        out.append(f"- Siswa yang sudah maksimal pada pre-test (N-gain tidak "
+                   f"terdefinisi): **{ceiling}**")
+    counts = learning["kategori"].value_counts()
     out.append("- Sebaran kategori N-gain: " + ", ".join(
         f"{k} = {int(v)} siswa" for k, v in counts.items()))
-    out.append(f"- Jumlah siswa naik: **{int((data['gain'] > 0).sum())}**, "
-               f"tetap: **{int((data['gain'] == 0).sum())}**, "
-               f"turun: **{int((data['gain'] < 0).sum())}**")
-    if (data["pre_total"] == 3).any():
+    out.append(f"- Jumlah siswa naik: **{int((learning['gain'] > 0).sum())}**, "
+               f"tetap: **{int((learning['gain'] == 0).sum())}**, "
+               f"turun: **{int((learning['gain'] < 0).sum())}**")
+    if (learning["pre_total"] == 3).any():
         out.append("- Catatan: sebagian siswa sudah memperoleh skor maksimal pada "
                    "pre-test, sehingga N-gain tidak terdefinisi.")
     out.append("")
 
     out += ["### 2.3 Uji Wilcoxon signed-rank", ""]
-    out += wilcoxon_block(data["pre_total"], data["post_total"])
+    out += wilcoxon_block(learning["pre_total"], learning["post_total"])
     out += ["", "### 2.4 Perubahan per butir (McNemar)", "",
             "| Butir | Soal | Hasil uji |", "|---|---|---|"]
     questions = {
@@ -294,14 +321,14 @@ def main() -> int:
     }
     for i in range(1, 4):
         out.append(f"| B{i} | {questions[str(i)]} | "
-                   f"{mcnemar_row(data[f'pre_b{i}_ok'], data[f'post_b{i}_ok'])} |")
+                   f"{mcnemar_row(learning[f'pre_b{i}_ok'], learning[f'post_b{i}_ok'])} |")
 
     out += ["", "### 2.5 Persentase jawaban benar per butir", "",
             "| Butir | Pre (%) | Post (%) |", "|---|---:|---:|"]
     for i in range(1, 4):
-        pre_ok = int(data[f"pre_b{i}_ok"].sum())
-        post_ok = int(data[f"post_b{i}_ok"].sum())
-        out.append(f"| B{i} | {pct(pre_ok, len(data))} | {pct(post_ok, len(data))} |")
+        pre_ok = int(learning[f"pre_b{i}_ok"].sum())
+        post_ok = int(learning[f"post_b{i}_ok"].sum())
+        out.append(f"| B{i} | {pct(pre_ok, len(learning))} | {pct(post_ok, len(learning))} |")
 
     # Bagian A
     out += ["", "## 3. Kuesioner pengalaman (post-test)", ""]
@@ -309,11 +336,11 @@ def main() -> int:
     for i in range(1, 11):
         out.append(f"**A{i}**")
         out.append("")
-        out += distribution(data[f"post_a{i}"])
+        out += distribution(post_data[f"post_a{i}"])
         out.append("")
 
     experience_cols = ["post_a1", "post_a2", "post_a3", "post_a4", "post_a7"]
-    exp = data[experience_cols].map(
+    exp = post_data[experience_cols].map(
         lambda v: LIKERT_A.get(v) if isinstance(v, str) else None)
     exp_mean = exp.mean(axis=1, skipna=True)
     overall_exp = exp_mean.dropna()
@@ -327,7 +354,7 @@ def main() -> int:
                 f"- Skor pengalaman (0–100): **{num(scale_100, 1)}**",
                 f"- Jumlah responden: **{len(overall_exp)}**"]
 
-    ratings = pd.to_numeric(data.get("nilai_1_10", pd.Series(dtype=str)),
+    ratings = pd.to_numeric(post_data.get("nilai_1_10", pd.Series(dtype=str)),
                             errors="coerce").dropna()
     if not ratings.empty:
         out += ["", "### 3.3 Nilai keseluruhan (1–10)", "",
@@ -349,8 +376,8 @@ def main() -> int:
     output = Path(args.output)
     output.write_text("\n".join(out) + "\n", encoding="utf-8")
     print("OK", output)
-    print(f"Responden: {len(data)} | pre {num(pre_desc['mean'], 2)} -> "
-          f"post {num(post_desc['mean'], 2)}")
+    print(f"Pasangan: {len(learning)} | usability: {len(post_data)} | "
+          f"pre {num(pre_desc['mean'], 2)} -> post {num(post_desc['mean'], 2)}")
     return 0
 
 

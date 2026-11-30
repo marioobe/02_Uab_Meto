@@ -40,6 +40,9 @@ Backups/
 # Rekaman suara penutur (data pribadi, tidak diunggah)
 docs/rekaman penutur/
 
+# Scan lembar pre/post test siswa (data pribadi, simpan lokal)
+docs/instrumen_smp_putri/Dokumentasi/
+
 # Berkas temp root
 hudzoom.png
 

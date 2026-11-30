@@ -4,7 +4,7 @@ Berkas: `Rekap_Data_SMP.csv`
 
 ## 1. Siapa yang diisi
 
-Hanya **10 siswa** kelas **VIII A** yang mengembalikan lembar pre-test **dan** post-test secara lengkap. Siswa lain (dari 29) tidak dimasukkan, tetapi jumlahnya tetap dicatat sebagai populasi kelas di artikel.
+Data berisi **9 pasangan** pre–post (S01–S09) dan **1 lembar post-only** (S10) untuk analisis penerimaan pengguna. Populasi kelas 29 siswa; tiga lembar pre-test tanpa pasangan dan satu lembar post-test tanpa pasangan pre-test tidak dimasukkan ke analisis hasil belajar. Rincian pencocokan ada di `Catatan_Pencocokan_Data.md`.
 
 ## 2. Aturan pengisian
 
@@ -22,9 +22,11 @@ Hanya **10 siswa** kelas **VIII A** yang mengembalikan lembar pre-test **dan** p
 Ketentuan:
 
 1. Bagian A dan B diisi **huruf kapital** `A`, `B`, `C`, atau `D` saja.
-2. Jawaban kosong dibiarkan kosong — jangan diisi `-` atau `0`.
-3. Bagian C (nilai & saran) tidak wajib lengkap.
-4. Jangan mengubah urutan kolom.
+2. Jawaban Bagian A yang kosong dibiarkan kosong.
+3. Jawaban Bagian B yang kosong dihitung **0** saat analisis (tidak menjawab = tidak tahu).
+4. Bagian C (nilai & saran) tidak wajib lengkap.
+5. Jangan mengubah urutan kolom.
+6. S10 hanya berisi jawaban post-test; kolom pre dibiarkan kosong.
 
 ## 3. Kunci Bagian B
 
@@ -78,9 +80,9 @@ Jangan mengubah kolom `butir`, `aspek`, dan `pernyataan`.
 
 ## 7. Pemeriksaan sebelum analisis
 
-- [ ] Jumlah baris terisi = 10
+- [ ] Jumlah baris terisi = 10 (S01–S09 pasangan, S10 post-only)
 - [ ] Semua `kode` unik
-- [ ] Setiap siswa punya pre dan post lengkap
-- [ ] Hanya berisi huruf A–D
+- [ ] S01–S09 punya pre dan post; S10 hanya post
+- [ ] Hanya berisi huruf A–D (selain sel kosong)
 - [ ] `nilai_1_10` berisi angka 1–10
 - [ ] Kolom validasi terisi angka 1–5

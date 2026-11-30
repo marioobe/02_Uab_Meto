@@ -116,6 +116,7 @@ Menu editor tersedia: `Tools/UAB METO/…` (build data, build scene, build APK).
 | `instrumen_smp_putri/` | pre-test, post-test, kunci & rubrik, panduan Google Form |
 | `notebooklm/` | bahan sumber + prompt NotebookLM untuk slide presentasi peluncuran |
 | `Jurnal/` | naskah JTIIK, instrumen rekap, lembar validasi, skrip analisis |
+| `Speech_Prototype_Plan.md` | rencana mode "Cek Ucapan" offline (prototipe) |
 | `Deployment_SMP_2026-11-24.md` | artefak, hasil uji, batasan deploy |
 | `prompt_asset.md` | prompt generator aset (base map, interior, UI) |
 

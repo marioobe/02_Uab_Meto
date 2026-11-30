@@ -9,14 +9,14 @@ Email: 1[[email1]], 2[[email2]], 3[[email3]], 4[[email4]], 5[[email5]]
 (Naskah masuk: —, diterima untuk diterbitkan: —)
 
 > **Catatan kerja (hapus sebelum submit).**
-> Penanda `[ISI DATA: …]` diisi setelah rekap lembar siswa.
-> Penanda `[SITASI: …]` diisi setelah referensi diverifikasi (jangan dikarang).
-> Angka pada Subbab 3.1–3.2 dan 3.4 sudah sesuai kondisi aplikasi di repositori.
+> Angka 3.1–3.2, 3.4, 3.5, dan 3.6 sudah diisi dari data nyata.
+> Yang masih kosong: skor validasi media (3.3) dan 18 slot referensi (5).
+> Penanda `[SITASI: …]` hanya boleh diisi setelah referensi diverifikasi.
 > Template acuan: JTIIK, Harvard style, 12 halaman.
 
 ## Abstrak
 
-Bahasa Dawan merupakan bahasa daerah yang dituturkan masyarakat Timor Tengah Utara dan menghadapi penurunan jumlah penutur muda. Media pembelajaran yang tersedia umumnya berupa daftar kosakata dan buku teks, sehingga kurang melibatkan siswa secara aktif. Penelitian ini mengembangkan game petualangan dua dimensi berbasis data untuk pembelajaran kosakata bahasa Dawan serta mengevaluasi kelayakannya secara terbatas. Pengembangan mengikuti tahapan Multimedia Development Life Cycle (MDLC) yang terdiri atas konsep, perancangan, pengumpulan bahan, pembuatan, pengujian, dan distribusi. Produk memuat satu peta kampung, tiga lokasi belajar (Dapur, Rumah, dan Kebun), 32 objek kosakata, dan 124 soal, serta berjalan luring tanpa akun pada perangkat Android. Validasi materi dilakukan oleh penutur asli dan menghasilkan 31 objek berstatus valid serta 1 objek berstatus draf. Validasi media oleh satu ahli menghasilkan nilai Aiken V rata-rata `[ISI DATA: …]` dengan kategori `[ISI DATA: …]`. Pengujian fungsional menjalankan 264 assertion dengan 0 kegagalan dan tidak menemukan fatal exception pada perangkat uji. Uji coba terbatas kepada 10 siswa kelas VIII A menunjukkan rata-rata skor kosakata meningkat dari `[ISI DATA: …]` menjadi `[ISI DATA: …]` dari skala 3 dengan N-gain `[ISI DATA: …]` (kategori `[ISI DATA: …]`), serta skor pengalaman pengguna `[ISI DATA: …]` dari 100. Temuan ini menunjukkan bahwa game yang dirancang dengan data terpisah, validasi penutur asli, dan dukungan luring berpotensi menjadi media pendukung pembelajaran bahasa Dawan, dengan catatan ukuran sampel yang terbatas.
+Bahasa Dawan merupakan bahasa daerah yang dituturkan masyarakat Timor Tengah Utara dan menghadapi penurunan jumlah penutur muda. Media pembelajaran yang tersedia umumnya berupa daftar kosakata dan buku teks, sehingga kurang melibatkan siswa secara aktif. Penelitian ini mengembangkan game petualangan dua dimensi berbasis data untuk pembelajaran kosakata bahasa Dawan serta mengevaluasi kelayakannya secara terbatas. Pengembangan mengikuti tahapan Multimedia Development Life Cycle (MDLC) yang terdiri atas konsep, perancangan, pengumpulan bahan, pembuatan, pengujian, dan distribusi. Produk memuat satu peta kampung, tiga lokasi belajar (Dapur, Rumah, dan Kebun), 32 objek kosakata, dan 124 soal, serta berjalan luring tanpa akun pada perangkat Android. Validasi materi dilakukan oleh penutur asli dan menghasilkan 31 objek berstatus valid serta 1 objek berstatus draf. Validasi media oleh satu ahli menghasilkan nilai Aiken V rata-rata `[ISI DATA: …]` dengan kategori `[ISI DATA: …]`. Pengujian fungsional menjalankan 264 assertion dengan 0 kegagalan dan tidak menemukan fatal exception pada perangkat uji. Uji coba terbatas kepada sembilan pasangan siswa kelas VIII A menunjukkan skor kosakata pre-test 2,67 (SD 0,50) dan post-test 3,00 (SD 0,00) dari skala 3. Perbedaan ini tidak signifikan (Wilcoxon W = 0; p = 0,25) karena enam dari sembilan siswa sudah mencapai skor maksimal pada pre-test. Skor pengalaman pengguna mencapai 88,7 dari 100 dan nilai keseluruhan 9,2 dari 10. Temuan ini menunjukkan bahwa game yang dirancang dengan data terpisah, validasi penutur asli, dan dukungan luring layak menjadi media pendukung pembelajaran bahasa Dawan, tetapi dampaknya terhadap hasil belajar belum dapat disimpulkan dari instrumen tiga butir yang mengalami efek langit-langit.
 
 **Kata kunci:** bahasa Dawan, game edukasi, MDLC, validasi penutur asli, pembelajaran bahasa daerah
 
@@ -24,7 +24,7 @@ Bahasa Dawan merupakan bahasa daerah yang dituturkan masyarakat Timor Tengah Uta
 
 ## Abstract
 
-Dawan is a regional language spoken in North Central Timor that faces a declining number of young speakers. Most available learning media are vocabulary lists and textbooks, which offer limited active involvement. This study develops a data-driven two-dimensional adventure game for Dawan vocabulary learning and evaluates its feasibility on a limited scale. The development follows the Multimedia Development Life Cycle (MDLC), covering concept, design, material collection, assembly, testing, and distribution. The product contains one village map, three learning locations (kitchen, house, and garden), 32 vocabulary objects, and 124 questions, and runs offline without an account on Android devices. Material validation by a native speaker resulted in 31 valid objects and one draft object. Media validation by one expert produced an average Aiken V of `[ISI DATA: …]`, categorized as `[ISI DATA: …]`. Functional testing executed 264 assertions with zero failures and found no fatal exceptions on the test device. A limited trial with 10 eighth-grade students showed that the average vocabulary score increased from `[ISI DATA: …]` to `[ISI DATA: …]` on a 3-point scale, with an N-gain of `[ISI DATA: …]` (`[ISI DATA: …]` category), and a user experience score of `[ISI DATA: …]` out of 100. These findings suggest that a game with separated content data, native-speaker validation, and offline support can serve as a supplementary medium for Dawan language learning, while acknowledging the limited sample size.
+Dawan is a regional language spoken in North Central Timor that faces a declining number of young speakers. Most available learning media are vocabulary lists and textbooks, which offer limited active involvement. This study develops a data-driven two-dimensional adventure game for Dawan vocabulary learning and evaluates its feasibility on a limited scale. The development follows the Multimedia Development Life Cycle (MDLC), covering concept, design, material collection, assembly, testing, and distribution. The product contains one village map, three learning locations (kitchen, house, and garden), 32 vocabulary objects, and 124 questions, and runs offline without an account on Android devices. Material validation by a native speaker resulted in 31 valid objects and one draft object. Media validation by one expert produced an average Aiken V of `[ISI DATA: …]`, categorized as `[ISI DATA: …]`. Functional testing executed 264 assertions with zero failures and found no fatal exceptions on the test device. A limited trial with nine matched eighth-grade students showed a vocabulary pre-test score of 2.67 (SD 0.50) and a post-test score of 3.00 (SD 0.00) on a 3-point scale. The difference was not significant (Wilcoxon W = 0; p = 0.25) because six of nine students had already reached the maximum score at pre-test. The user experience score reached 88.7 out of 100 and an overall rating of 9.2 out of 10. These findings suggest that a game with separated content data, native-speaker validation, and offline support is feasible as a supplementary medium for Dawan language learning, but its effect on learning outcomes cannot be concluded from a three-item instrument that exhibited a ceiling effect.
 
 **Keywords:** Dawan language, educational game, MDLC, native-speaker validation, regional language learning
 
@@ -48,11 +48,13 @@ Tujuan penelitian ini adalah mengembangkan game petualangan dua dimensi untuk pe
 
 Penelitian ini menggunakan pendekatan penelitian dan pengembangan (research and development) dengan model Multimedia Development Life Cycle (MDLC) yang terdiri atas enam tahap: concept, design, material collecting, assembly, testing, dan distribution `[SITASI: MDLC Luther–Sutopo]`. Model ini dipilih karena tahapannya sesuai untuk produk multimedia yang menggabungkan aset visual, audio, dan interaksi, serta menempatkan pengujian sebagai tahap tersendiri sebelum distribusi. Alur penelitian disajikan pada Gambar 1.
 
-`[GAMBAR 1: diagram alur MDLC — concept → design → material collecting → assembly → testing → distribution]`
+Tahap concept menetapkan tujuan pembelajaran, audiens siswa SMP, dan batasan luring. Tahap design menghasilkan alur peta kampung, tiga lokasi belajar, struktur panel informasi, kuis lima soal, serta rancangan penyimpanan progres. Tahap material collecting mengumpulkan 32 objek kosakata, 124 soal, gambar, dan 31 rekaman penutur asli. Tahap assembly membangun aplikasi Unity dengan data terpisah dari logika permainan. Tahap testing menjalankan 264 assertion otomatis, pengujian perangkat, dan uji coba terbatas. Tahap distribution menghasilkan APK luring untuk perangkat Android.
+
+![Gambar 1. Alur penelitian MDLC](figures/fig1_mdlc.png)
 
 ### 2.2 Responden dan Lokasi
 
-Uji coba dilaksanakan di kelas VIII A sebuah SMP di Kabupaten Timor Tengah Utara. Populasi kelas berjumlah 29 siswa, sedangkan responden yang dianalisis berjumlah 10 siswa karena hanya lembar pre-test dan post-test mereka yang terisi lengkap dan dapat dipasangkan berdasarkan kode siswa. Pemilihan responden bersifat purposif berdasarkan kelengkapan data, bukan acak, sehingga hasil tidak digeneralisasi ke seluruh populasi kelas.
+Uji coba dilaksanakan di kelas VIII A sebuah SMP di Kabupaten Timor Tengah Utara. Populasi kelas berjumlah 29 siswa. Sebanyak 12 lembar pre-test dan 10 lembar post-test terkumpul. Sembilan pasangan dapat dicocokkan berdasarkan nama dan nama panggilan; tiga lembar pre-test tanpa pasangan dikeluarkan dari analisis hasil belajar, sedangkan satu lembar post-test tanpa pasangan pre-test tetap digunakan untuk analisis penerimaan pengguna. Pemilihan responden bersifat purposif berdasarkan kelengkapan data, bukan acak, sehingga hasil tidak digeneralisasi ke seluruh populasi kelas.
 
 Validasi materi dilakukan oleh satu penutur asli bahasa Dawan yang memahami variasi TTU. Validasi media dilakukan oleh satu dosen bidang teknologi informasi menggunakan instrumen 20 butir.
 
@@ -92,7 +94,7 @@ Perubahan hasil belajar dianalisis melalui N-gain Hake:
 N-gain = (skor post − skor pre) / (skor maksimal − skor pre)
 ```
 
-dengan kategori tinggi (≥ 0,70), sedang (0,30–0,69), dan rendah (< 0,30) `[SITASI: Hake 1998]`. Karena jumlah responden kecil (n = 10) dan sebaran data tidak diasumsikan normal, perbedaan pre-test dan post-test diuji dengan Wilcoxon signed-rank pada taraf 0,05, dilengkapi effect size r = |Z|/√n. Perubahan tiap butir diuji dengan McNemar exact. Data kuesioner disajikan dalam bentuk frekuensi dan persentase.
+dengan kategori tinggi (≥ 0,70), sedang (0,30–0,69), dan rendah (< 0,30) `[SITASI: Hake 1998]`. Karena jumlah pasangan kecil (n = 9) dan sebaran data tidak diasumsikan normal, perbedaan pre-test dan post-test diuji dengan Wilcoxon signed-rank pada taraf 0,05. Effect size tidak diinterpretasikan karena hanya tiga pasangan yang berubah. Jawaban kosong pada Bagian B dihitung 0 (tidak menjawab dianggap tidak tahu). Perubahan tiap butir diuji dengan McNemar exact. Data kuesioner disajikan dalam bentuk frekuensi dan persentase.
 
 ## 3. HASIL DAN PEMBAHASAN
 
@@ -106,21 +108,27 @@ Produk berupa game petualangan dua dimensi yang menempatkan pemain sebagai seora
 |---|---|
 | Platform | Android, minSdk 26 (Android 8.0) |
 | Teknologi | Unity 6 (6000.6.0f1), IL2CPP |
-| Arsitektur | arm64-v8a dan armeabi-v7a (APK universal) |
-| Ukuran pemasangan | ± 97 MB |
+| Arsitektur | arm64-v8a (APK uji); build universal arm64 + armeabi-v7a tersedia |
+| Ukuran pemasangan | ± 71 MB (arm64) |
 | Mode | Luring, tanpa akun dan tanpa login |
 | Lokasi | 1 peta kampung, 3 lokasi belajar (Dapur, Rumah, Kebun) |
-| Konten | 32 objek kosakata, 124 soal, 12 topik kurikulum |
+| Konten | 32 objek kosakata, 124 soal, 12 topik (6 berisi) |
 | Penyimpanan | `save.json` versi 5, salinan cadangan, migrasi versi |
 | Perangkat uji | OPPO A3s (Android 8.1, arm64) |
 
 Arsitektur aplikasi memisahkan data konten dari logika permainan. Setiap objek belajar disimpan sebagai aset data yang memuat nama Indonesia, nama Dawan, cara baca, penjelasan, gambar, audio, dan daftar soal. Pemisahan ini memungkinkan penambahan atau pembaruan kosakata tanpa mengubah kode tampilan, sekaligus memungkinkan setiap objek memiliki status validasi tersendiri (Gambar 2).
 
-`[GAMBAR 2: arsitektur runtime — bootstrap, layanan save/pengaturan/progres, pemuat kurikulum, router scene, UI]`
+![Gambar 2. Arsitektur runtime aplikasi](figures/fig2_arsitektur.png)
 
 Peta kampung menjadi pusat navigasi menuju tiga lokasi. Dapur dan Kebun terbuka sejak awal, sedangkan Rumah terbuka setelah pemain lulus kuis Dapur. Alur ini dirancang agar pemain mengenal kosakata dasar terlebih dahulu sebelum menerapkannya pada konteks yang lebih luas (Gambar 3).
 
-`[GAMBAR 3: peta kampung dan alur scene]`
+![Gambar 3. Peta kampung sebagai pusat navigasi](../../Builds/Android/dist/Bukti_Spotlight/01_Base_Map.jpg)
+
+Panel informasi menampilkan nama Indonesia, nama Dawan, cara baca, status validasi, serta tombol Dengarkan, Kuis, dan Tutup (Gambar 4). Panel ini menjadi titik utama interaksi antara objek, kosakata, audio, dan kuis.
+
+![Gambar 4. Panel informasi objek](../../Builds/Android/dist/Bukti_Spotlight/03_Panel_Bangku.jpg)
+
+Di luar objek dan panel, produk memiliki HUD yang menampilkan hati, XP, dan level; hati maksimal tiga dan berkurang saat jawaban salah. Kuis terdiri atas lima soal dengan ambang lulus 70; keberhasilan memberi badge dan membuka lokasi berikutnya. Terdapat sembilan badge dan papan peringkat lokal sepuluh teratas. Progres disimpan dalam `save.json` versi 5 dengan salinan cadangan dan migrasi versi, sehingga tetap tersedia setelah aplikasi ditutup.
 
 ### 3.2 Validasi Materi
 
@@ -167,54 +175,62 @@ Pengujian fungsional dijalankan melalui assertion otomatis pada tahap pengembang
 | Mode luring | Berfungsi tanpa koneksi |
 | Fatal exception | 0 |
 
+Pengujian perangkat dilakukan pada OPPO A3s (Android 8.1, arm64). Pemasangan dan peluncuran berhasil, tidak ditemukan fatal exception, dan progres bertahan setelah aplikasi ditutup. Pada perangkat tersebut output audio tidak tersedia karena driver perangkat, sehingga aplikasi menangani pemutaran tanpa crash; pengujian audio pelafalan berhasil pada perangkat Android 16. Batasan ini menunjukkan bahwa kualitas audio perlu diuji pada lebih banyak merek perangkat.
+
 ### 3.5 Hasil Belajar Kosakata
 
-Skor pre-test dan post-test 10 responden disajikan pada Tabel 6 dan Gambar 4. `[ISI DATA: skor per siswa dari Hasil_Analisis.md]`
+Sebanyak 12 lembar pre-test dan 10 lembar post-test terkumpul. Sembilan pasangan dapat dicocokkan berdasarkan nama dan nama panggilan. Tiga lembar pre-test tanpa pasangan dikeluarkan dari analisis hasil belajar, sedangkan satu lembar post-test tanpa pasangan pre-test tetap digunakan untuk analisis penerimaan pengguna. Skor pre-test dan post-test disajikan pada Tabel 6 dan Gambar 5.
 
 **Tabel 6. Statistik deskriptif skor kosakata**
 
 | Data | n | Rata-rata | SD | Min | Maks |
 |---|---:|---:|---:|---:|---:|
-| Pre-test (0–3) | 10 | `[ISI DATA]` | `[ISI DATA]` | `[ISI DATA]` | `[ISI DATA]` |
-| Post-test (0–3) | 10 | `[ISI DATA]` | `[ISI DATA]` | `[ISI DATA]` | `[ISI DATA]` |
+| Pre-test (0–3) | 9 | 2,67 | 0,50 | 2 | 3 |
+| Post-test (0–3) | 9 | 3,00 | 0,00 | 3 | 3 |
 
-`[GAMBAR 4: grafik rata-rata pre-test dan post-test atau sebaran N-gain]`
+![Gambar 5. Perubahan skor pre-test dan post-test](figures/fig4_prepost.png)
 
-`[ISI DATA: hasil Wilcoxon — W, p, effect size r; sebaran kategori N-gain; hasil McNemar per butir]`
+Tiga siswa meningkat dari skor 2 menjadi 3, sedangkan enam siswa sudah memperoleh skor maksimal sejak pre-test. Uji Wilcoxon signed-rank menghasilkan W = 0 dan p = 0,25, sehingga perbedaan tidak signifikan pada taraf 0,05. N-gain sebesar 1,00 hanya terdefinisi untuk tiga siswa; enam siswa tidak memiliki ruang peningkatan. Pada tingkat butir, B1 (jagung/Pena) dan B3 (tikar/Na'he) sudah dijawab benar oleh seluruh responden pada pre-test dan post-test, sedangkan B2 (sumur/Oe mata) meningkat dari 6 dari 9 (66,7%) menjadi 9 dari 9 (100%) dengan McNemar p = 0,25.
+
+Dengan demikian, data ini tidak dapat digunakan untuk menyimpulkan peningkatan penguasaan kosakata. Instrumen tiga butir mengalami efek langit-langit karena sebagian besar siswa sudah mengetahui ketiga kata sebelum memakai aplikasi.
 
 ### 3.6 Pengalaman Pengguna
 
-`[ISI DATA: distribusi jawaban 10 butir, skor pengalaman 0–100, rata-rata nilai 1–10, kutipan saran siswa]`
+Kuesioner pengalaman diisi oleh 10 siswa. Sebagian besar jawaban berada pada kategori A atau B untuk seluruh butir. Skor pengalaman dari lima butir positif (A1, A2, A3, A4, dan A7) adalah 3,66 dari 4, setara 88,7 dari 100. Nilai keseluruhan rata-rata 9,2 dari 10 (median 9,5; rentang 6–10).
 
 **Tabel 7. Ringkasan kuesioner pengalaman**
 
-| Aspek | Butir | Hasil |
-|---|---|---|
-| Tampilan | A1 | `[ISI DATA]` |
-| Pemahaman tujuan | A2 | `[ISI DATA]` |
-| Kemudahan tombol/menu | A3 | `[ISI DATA]` |
-| Kontrol | A4 | `[ISI DATA]` |
-| Kepuasan keseluruhan | A7 | `[ISI DATA]` |
-| Persepsi belajar kosakata | A8 | `[ISI DATA]` |
-| Keinginan bermain lagi | A9 | `[ISI DATA]` |
-| Rekomendasi | A10 | `[ISI DATA]` |
-| Nilai keseluruhan (1–10) | C11 | `[ISI DATA]` |
+| Aspek | Butir | A | B | C | D |
+|---|---|---:|---:|---:|---:|
+| Tampilan | A1 | 7 | 3 | 0 | 0 |
+| Pemahaman tujuan | A2 | 6 | 4 | 0 | 0 |
+| Kemudahan tombol/menu | A3 | 6 | 4 | 0 | 0 |
+| Kontrol | A4 | 7 | 3 | 0 | 0 |
+| Tingkat kesulitan | A5 | 8 | 0 | 0 | 2 |
+| Kelancaran | A6 | 8 | 2 | 0 | 0 |
+| Kepuasan keseluruhan | A7 | 7 | 3 | 0 | 0 |
+| Persepsi belajar kosakata | A8 | 8 | 2 | 0 | 0 |
+| Keinginan bermain lagi | A9 | 7 | 3 | 0 | 0 |
+| Rekomendasi | A10 | 9 | 1 | 0 | 0 |
+| Nilai keseluruhan (1–10) | C11 | rata-rata 9,2; median 9,5; rentang 6–10 | | | |
+
+Saran yang muncul mencakup perluasan peta, penambahan karakter dan hewan, perbaikan audio, serta penyesuaian desain karakter.
 
 ### 3.7 Pembahasan
 
-`[ISI DATA: setelah angka tersedia]`
+Temuan penelitian ini perlu dibaca dalam tiga lapis. Pertama, dari sisi produk, pemisahan data konten dari logika permainan memungkinkan validasi per objek dan pembaruan kosakata tanpa membangun ulang aplikasi, sejalan dengan prinsip arsitektur data-driven pada pengembangan media pembelajaran `[SITASI: data-driven learning content]`. Status validasi yang tampil kepada pengguna juga memberi transparansi yang jarang ditemukan pada game bahasa daerah. Kedua, dari sisi pengguna, penerimaan tergolong tinggi: skor pengalaman 88,7 dari 100 dan nilai keseluruhan 9,2 dari 10. Dukungan luring dan kompatibilitas perangkat 64-bit dan 32-bit memperluas jangkauan aplikasi pada perangkat yang tersedia di sekolah `[SITASI: offline mobile learning]`.
 
-Pembahasan akan menghubungkan tiga temuan. Pertama, pemisahan data konten dari logika permainan memungkinkan validasi per objek dan pembaruan kosakata tanpa membangun ulang aplikasi, sejalan dengan prinsip arsitektur data-driven pada pengembangan media pembelajaran `[SITASI: data-driven learning content]`. Kedua, dukungan luring dan kompatibilitas 32-bit memperluas jangkauan aplikasi pada perangkat yang tersedia di sekolah `[SITASI: offline mobile learning]`. Ketiga, peningkatan skor kosakata perlu dibaca sebagai indikasi awal karena jumlah responden dan butir tes terbatas `[SITASI: keterbatasan uji coba skala kecil]`.
+Ketiga, dari sisi hasil belajar, data tidak menunjukkan peningkatan yang signifikan (p = 0,25). Efek langit-langit terjadi karena 6 dari 9 siswa sudah menjawab ketiga butir dengan benar pada pre-test. Temuan ini bukan bukti bahwa game tidak bermanfaat, melainkan bahwa instrumen tiga butir tidak sensitif untuk mendeteksi perubahan pada kelompok yang sudah mendekati skor maksimal. Pemilihan kata yang sudah dikenal siswa, jumlah butir yang sedikit, dan tidak adanya kelompok kontrol membuat klaim efektivitas tidak dapat ditegakkan `[SITASI: keterbatasan uji coba skala kecil]`. Penelitian berikutnya perlu memilih kosakata yang belum dikuasai, menambah butir setara, dan mengacak urutan penyajian.
 
-Perbandingan dengan penelitian game bahasa daerah lain `[SITASI: …]` akan digunakan untuk menunjukkan posisi kontribusi, khususnya pada aspek validasi penutur asli dan transparansi status validasi konten.
+Perbandingan dengan penelitian game bahasa daerah lain `[SITASI: …]` menunjukkan bahwa kontribusi utama penelitian ini terletak pada kombinasi arsitektur data-driven, validasi penutur asli, dan transparansi status validasi konten, bukan pada besaran efek pembelajaran. Kombinasi tersebut relevan bagi pengembang yang perlu menjaga akurasi konten sekaligus keterjangkauan perangkat.
 
 ## 4. PENUTUP
 
-Penelitian ini menghasilkan game petualangan dua dimensi untuk pembelajaran kosakata bahasa Dawan yang dibangun melalui tahapan MDLC, memisahkan data konten dari logika permainan, dan berjalan luring pada perangkat Android. Validasi penutur asli menetapkan 31 dari 32 objek sebagai valid, sedangkan pengujian fungsional menjalankan 264 assertion tanpa kegagalan dan tidak menemukan fatal exception pada perangkat uji. Uji coba terbatas kepada 10 siswa kelas VIII A menunjukkan `[ISI DATA: arah perubahan skor]` dengan N-gain `[ISI DATA]`, serta skor pengalaman pengguna `[ISI DATA]`.
+Penelitian ini menghasilkan game petualangan dua dimensi untuk pembelajaran kosakata bahasa Dawan yang dibangun melalui tahapan MDLC, memisahkan data konten dari logika permainan, dan berjalan luring pada perangkat Android. Validasi penutur asli menetapkan 31 dari 32 objek sebagai valid, sedangkan pengujian fungsional menjalankan 264 assertion tanpa kegagalan dan tidak menemukan fatal exception pada perangkat uji. Uji coba terbatas kepada sembilan pasangan siswa kelas VIII A menunjukkan skor pre-test 2,67 dan post-test 3,00 dari skala 3, tetapi perbedaannya tidak signifikan (p = 0,25) karena efek langit-langit. Skor pengalaman pengguna mencapai 88,7 dari 100.
 
 Kontribusi penelitian ini terletak pada rancangan arsitektur konten yang dapat divalidasi bertahap, mekanisme pelabelan status validasi yang tampil kepada pengguna, serta implementasi luring yang mendukung perangkat 64-bit dan 32-bit. Kontribusi tersebut relevan bagi pengembang media bahasa daerah yang perlu menjaga akurasi konten sekaligus keterjangkauan perangkat.
 
-Penelitian ini memiliki beberapa keterbatasan. Responden berjumlah 10 siswa dari 29 siswa kelas VIII A dan dipilih berdasarkan kelengkapan data, sehingga hasil tidak dapat digeneralisasi. Tes kosakata hanya terdiri atas tiga butir dan belum mencakup seluruh materi. Penelitian juga tidak menggunakan kelompok kontrol, sehingga tidak dapat menyimpulkan efektivitas dibandingkan metode lain. Validasi media dilakukan oleh satu validator, sehingga belum mencerminkan kesepakatan antar-penilai.
+Penelitian ini memiliki beberapa keterbatasan. Pasangan responden berjumlah 9 dari 29 siswa kelas VIII A; 12 lembar pre-test dan 10 lembar post-test terkumpul, tiga lembar pre-test tanpa pasangan dikeluarkan, dan satu lembar post-test tanpa pasangan pre-test hanya dipakai untuk analisis penerimaan pengguna. Pemilihan responden bersifat purposif, sehingga hasil tidak dapat digeneralisasi. Tes kosakata hanya terdiri atas tiga butir dan mengalami efek langit-langit karena sebagian besar siswa sudah menjawab benar pada pre-test. Penelitian juga tidak menggunakan kelompok kontrol, sehingga tidak dapat menyimpulkan efektivitas dibandingkan metode lain. Validasi media dilakukan oleh satu validator, sehingga belum mencerminkan kesepakatan antar-penilai.
 
 Penelitian selanjutnya disarankan memperluas jumlah responden dan sekolah, menambah butir tes kosakata yang setara, melibatkan lebih dari satu validator media, serta menguji perangkat 32-bit secara langsung. Pengembangan lanjutan juga dapat menambahkan topik kurikulum yang belum tersedia setelah divalidasi penutur.
 

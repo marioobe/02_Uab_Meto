@@ -113,7 +113,7 @@ Menu editor tersedia: `Tools/UAB METO/…` (build data, build scene, build APK).
 | `Stage5B_ScrollAudio.md` | uji scroll & audio `.wav`/`.m4a` |
 | `Stage5D_SpotlightBGM.md` | perbaikan titik Dapur & musik latar |
 | `Stage5E_KarakterBaru.md` | penggantian spritesheet karakter & pembersihan tepi |
-| `instrumen_smp_putri/` | pre-test, post-test, kunci & rubrik, panduan Google Form |
+| `instrumen_smp_putri/` | pre-test, post-test, kunci & rubrik, panduan Google Form, laporan uji APK 24 Nov 2026 |
 | `notebooklm/` | bahan sumber + prompt NotebookLM untuk slide presentasi peluncuran |
 | `Jurnal/` | naskah JTIIK, instrumen rekap, lembar validasi, skrip analisis |
 | `Speech_Prototype_Plan.md` | rencana mode "Cek Ucapan" offline (prototipe) |

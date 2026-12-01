@@ -17,6 +17,9 @@ template rekap, dan panduan Google Form.
 | `Lembar_PostTest_SMP_Putri.docx` | siswa | versi cetak post-test (Word, 2 halaman) |
 | `Lembar_PreTest_SMP_Putri.pdf` | siswa | versi siap cetak pre-test (2 halaman) |
 | `Lembar_PostTest_SMP_Putri.pdf` | siswa | versi siap cetak post-test (2 halaman) |
+| `Laporan_Test_APK_SMP_Putri.md` | panitia/sekolah | laporan uji coba 24 November 2026 (sumber) |
+| `Laporan_Test_APK_SMP_Putri.docx` | panitia/sekolah | laporan Word, 10 halaman, 6 foto |
+| `Laporan_Test_APK_SMP_Putri.pdf` | panitia/sekolah | laporan siap cetak, 10 halaman |
 
 ## Alur pelaksanaan (usulan, total ±60 menit)
 
@@ -74,3 +77,22 @@ ke siswa sebelum post-test selesai**.
 - Soal "Belum tahu" disediakan agar siswa tidak menebak secara paksa.
 - Untuk laporan, sajikan: jumlah responden, rata-rata pre/post, N-gain,
   persentase kepuasan, dan kutipan saran siswa.
+
+## Laporan uji coba 24 November 2026
+
+Laporan lengkap ada di `Laporan_Test_APK_SMP_Putri.docx` / `.pdf`.
+Ringkasan hasil:
+
+| Aspek | Hasil |
+|---|---:|
+| Pasangan pre–post | 9 |
+| Pre-test | 2,67 / 3 |
+| Post-test | 3,00 / 3 |
+| Wilcoxon | W = 0; p = 0,25 (tidak signifikan) |
+| Penerimaan pengguna | 88,7 / 100 |
+| Nilai keseluruhan | 9,2 / 10 |
+| Foto dokumentasi | 13 berkas di `Dokumentasi/` |
+
+Laporan mencatat efek langit-langit: 6 dari 9 siswa sudah 3/3 pada pre-test,
+sehingga peningkatan hasil belajar tidak dapat disimpulkan dari instrumen tiga
+butir. Aplikasi tetap dapat digunakan dan diterima dengan baik.

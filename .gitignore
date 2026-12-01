@@ -27,6 +27,9 @@
 Thumbs.db
 .DS_Store
 
+# Word lock files
+~$*
+
 # Native build cache (IL2CPP)
 .utmp/
 
